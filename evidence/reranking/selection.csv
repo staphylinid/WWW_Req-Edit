@@ -1,0 +1,5 @@
+dataset,method,seed,selection_split,selected_lambda
+Qilin,MMR,20260914,valid,1.0
+Qilin,ICMF,20260914,valid,1.0
+KuaiSearch-lite,MMR,20260914,valid,1.0
+KuaiSearch-lite,ICMF,20260914,valid,0.9
