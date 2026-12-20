@@ -2,9 +2,9 @@
 
 Learned-projection implementation of *Breaking Information Cocoons Proactively: A Request-Guided Recommendation Editing Framework with Causal Parameter Localization*.
 
-## Reranking records
+## Reranking results
 
-[Evidence for Tables 1 and 2](evidence/reranking/README.md) includes timestamped MMR and ICMF logs, the validation grids, selected weights and an offline comparison script.
+[MMR and ICMF results for Tables 1 and 2](evidence/reranking/README.md) include the run logs, validation scores, selected weights and test metrics.
 
 ## Installation
 
